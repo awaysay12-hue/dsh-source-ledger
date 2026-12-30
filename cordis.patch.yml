@@ -1,0 +1,4 @@
+- insert:
+    - id: source-ledger
+      name: '@awaysay12-hue/dsh-source-ledger'
+      config: {}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Source ledger",
+    "description": "Keep research links, short notes, and citation-ready references locally. Ask DeepSeek to “save this source” after research, then “list my sources tagged research” or “make a bibliography from those sources”. The source_ledger tool stores only what you provide in a local JSON ledger; it never fetches or verifies URLs, and turning the plugin off keeps your saved sources."
+  }
+}

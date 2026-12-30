@@ -1,0 +1,50 @@
+{
+  "name": "@awaysay12-hue/dsh-source-ledger",
+  "version": "1.0.0",
+  "private": false,
+  "description": "A local source and citation ledger for DeepSeek Harness.",
+  "type": "module",
+  "license": "MIT",
+  "author": "awaysay12-hue",
+  "homepage": "https://github.com/awaysay12-hue/dsh-source-ledger#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/awaysay12-hue/dsh-source-ledger.git"
+  },
+  "bugs": {
+    "url": "https://github.com/awaysay12-hue/dsh-source-ledger/issues"
+  },
+  "keywords": [
+    "deepseek",
+    "dsh",
+    "dsh-plugin",
+    "citations",
+    "research",
+    "bookmarks"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
